@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Aasyn Recorder</title>
+        <item>
+            <title>0.1</title>
+            <pubDate>Thu, 03 Dec 2026 09:45:58 +0100</pubDate>
+            <sparkle:version>80</sparkle:version>
+            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+  <li>First version that can update itself</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/noahaasyn/recorder-releases/main/Recorder-80.zip" length="3363592" type="application/octet-stream" sparkle:edSignature="W1vWXQIhp0DcBlo5qfOsMl8PH1E9bPz3D9k6RVWVndd08GpcFCAkxaVwNnn6PGteoZ0bAKDUFkl8O3rTvwMEBQ=="/>
+        </item>
+    </channel>
+</rss>
